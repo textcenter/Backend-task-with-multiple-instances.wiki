@@ -1,0 +1,13 @@
+Welcome to the Backend-task-with-multiple-instances projects
+We are, textcenter.vdap.com, providing SMS, MMS service to business with a text application for businesses employees using to communication with their customers.
+There are two basic type of  services we provide
+
+1. Complete full SMS, MMS service where ours customers use our application, out backend service and and database. 
+2. Provide APIs for our customers to call to send MMS out, and we call their APIs when their customers text in.
+
+Our inhouse developers have very good relation with our customer's developers. Some of them request us to share the way we handle bulk texting in our backend service. That is the reason we created this repository to share what we are doing. Hopefully it would be helpful to our customers.
+If you have any better one, any suggestion or change request, please let us know.
+The flowchart for this project is available at https://textcenter.vdap.com/docs/Docs/BackendTaskFlowchart.pdf
+
+Thank you very much for support our texting services.
+ 
