@@ -7,7 +7,7 @@ There are two basic type of  services we provide
 
 Our inhouse developers have very good relation with our customer's developers. Some of them request us to share the way we handle bulk texting in our backend service. That is the reason we created this repository to share what we are doing. Hopefully it would be helpful to our customers.
 If you have any better one, any suggestion or change request, please let us know.
-The flowchart for this project is available at  [Flowchart](https://textcenter.vdap.com/docs/BackendTaskFlowchart.pdf)
+The flowchart for this project is available at  [https://textcenter.vdap.com/docs/BackendTaskFlowchart.pdf](https://textcenter.vdap.com/docs/BackendTaskFlowchart.pdf)
 
 Thank you very much for support our texting services.
  
