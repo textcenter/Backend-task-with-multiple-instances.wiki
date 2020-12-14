@@ -1,4 +1,4 @@
-![Text Center](https://textcenter.vdap.com/img/logo.png) [Textcenter.vdap.com](Textcenter.vdap.com)
+[![](https://textcenter.vdap.com/img/logo.png)](https://textcenter.vdap.com/img/logo.png)
 
 Welcome to the Backend-task-with-multiple-instances projects
 We are, textcenter.vdap.com, providing SMS, MMS service to business with a text application for businesses employees using to communication with their customers.
